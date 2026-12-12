@@ -1,19 +1,32 @@
 <div align="center">
 
-<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1486920/library_hero.jpg" alt="Tempest Rising Banner" width="100%" />
+<a href="https://store.steampowered.com/app/1486920/">
+  <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1486920/library_hero.jpg" alt="Tempest Rising Banner" width="100%" />
+</a>
 
 <br />
 
-<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1486920/logo.png" alt="Tempest Rising Logo" width="420" />
+<a href="https://store.steampowered.com/app/1486920/">
+  <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1486920/logo.png" alt="Tempest Rising Logo" width="420" />
+</a>
 
-<h3>Tempest Rising — Tam Türkçe Yama (v2.1.0.61180 + Veti DLC)</h3>
+<h3>Tempest Rising &amp; Tempest Rising: The Veti’s Wrath — Tam Türkçe Yama (v2.1.0.61180)</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Oyun%20Sürümü-v2.1.0.61180-E67E22?style=for-the-badge" alt="Oyun Sürümü" />
   <img src="https://img.shields.io/badge/Kapsam-8.701%20%2F%208.702%20(%2599.9)-2ECC71?style=for-the-badge" alt="Kapsam" />
-  <img src="https://img.shields.io/badge/Veti%20DLC-Tam%20Türkçe-9B59B6?style=for-the-badge" alt="Veti DLC" />
+  <img src="https://img.shields.io/badge/DLC-The%20Veti's%20Wrath%20Dahil-9B59B6?style=for-the-badge" alt="DLC" />
   <img src="https://img.shields.io/badge/Paket%20Boyutu-692%20KB-3498DB?style=for-the-badge" alt="Boyut" />
   <img src="https://img.shields.io/badge/Reklam%20%2F%20Filigran-Yok-1ABC9C?style=for-the-badge" alt="Temiz" />
+</p>
+
+<p>
+  <a href="https://store.steampowered.com/app/1486920/">
+    <img src="https://img.shields.io/badge/Steam-Tempest%20Rising-1B2838?style=for-the-badge&logo=steam&logoColor=white" alt="Tempest Rising Steam" />
+  </a>
+  <a href="https://store.steampowered.com/app/4114220/">
+    <img src="https://img.shields.io/badge/Steam%20DLC-The%20Veti's%20Wrath-1B2838?style=for-the-badge&logo=steam&logoColor=white" alt="The Veti's Wrath Steam" />
+  </a>
 </p>
 
 <br />
@@ -23,6 +36,12 @@
 </a>
 
 </div>
+
+---
+
+## Steam Sayfaları
+- **Ana Oyun:** [Tempest Rising (Steam)](https://store.steampowered.com/app/1486920/)
+- **Ek Paket (DLC):** [Tempest Rising: The Veti’s Wrath (Steam)](https://store.steampowered.com/app/4114220/)
 
 ---
 
@@ -48,12 +67,11 @@
 | `Game2` | Menüler, arayüz, GDF/Hanedan Kodeks, doktrinler | 3.555 | ✅ %99,97 Türkçe *(sadece yasal EULA EN)* |
 | `Game3` | Harita ve çatışma (Skirmish) açıklamaları | 143 | ✅ %100 Türkçe |
 | `Game4` | Veti Kodeks, Veti birimleri, yetenekler ve doktrinler | 586 | ✅ %100 Türkçe |
-| `Game5` | **Veti DLC** hikaye altyazıları, diyaloglar ve görev hedefleri | 1.334 | ✅ %100 Türkçe |
+| `Game5` | **Tempest Rising: The Veti’s Wrath** hikaye altyazıları, diyaloglar ve görev hedefleri | 1.334 | ✅ %100 Türkçe |
 | **Toplam** | **Tüm `v2.1.0.61180` metinleri** | **8.702** | **8.701 / 8.702 Türkçe** |
 
 ### Öne Çıkanlar
 - **Temiz & Hafif Paket:** Sadece gerekli 10 yerelleştirme dosyası (5 `de/*.locres` + 5 `2.1.0` `*.locmeta`, toplam **692 KB**). Oyunun diğer dillerine, fontlarına veya arayüz dosyalarına dokunmaz.
-- **Sıfır Reklam / Filigran:** İçerik tamamen taranmıştır; herhangi bir site reklamı, filigran veya yönlendirme içermez.
 - **Birebir `v2.1.0.61180` Uyumlu:** Tüm yer tutucular (`{0}`, `{ReductionPercentage}` vb.) ve zengin metin etiketleri (`<bh1>`, `</>` vb.) doğrulanmıştır.
 
 ---
