@@ -16,8 +16,8 @@
   <img src="https://img.shields.io/badge/Oyun%20Sürümü-v2.1.0.61180-E67E22?style=for-the-badge" alt="Oyun Sürümü" />
   <img src="https://img.shields.io/badge/Kapsam-8.701%20%2F%208.702%20(%2599.9)-2ECC71?style=for-the-badge" alt="Kapsam" />
   <img src="https://img.shields.io/badge/DLC-The%20Veti's%20Wrath%20Dahil-9B59B6?style=for-the-badge" alt="DLC" />
-  <img src="https://img.shields.io/badge/Paket%20Boyutu-692%20KB-3498DB?style=for-the-badge" alt="Boyut" />
-  <img src="https://img.shields.io/badge/Reklam%20%2F%20Filigran-Yok-1ABC9C?style=for-the-badge" alt="Temiz" />
+  <img src="https://img.shields.io/badge/Paket%20Boyutu-676%20KB-3498DB?style=for-the-badge" alt="Boyut" />
+  <img src="https://img.shields.io/badge/%C3%87eviri-%25100%20S%C4%B1f%C4%B1rdan%20%C3%96zg%C3%BCn-1ABC9C?style=for-the-badge" alt="Sıfırdan Özgün" />
 </p>
 
 <p>
@@ -71,7 +71,8 @@
 | **Toplam** | **Tüm `v2.1.0.61180` metinleri** | **8.702** | **8.701 / 8.702 Türkçe** |
 
 ### Öne Çıkanlar
-- **Temiz & Hafif Paket:** Sadece gerekli 10 yerelleştirme dosyası (5 `de/*.locres` + 5 `2.1.0` `*.locmeta`, toplam **692 KB**). Oyunun diğer dillerine, fontlarına veya arayüz dosyalarına dokunmaz.
+- **%100 Sıfırdan Özgün `v2.1.0.61180` Çevirisi:** Eski sürüm yamalarından hiçbir satır alınmadan tüm **8.701 satır** doğrudan orijinal `v2.1.0.61180` İngilizcesinden tek tutarlı sözlükle sıfırdan çevrilmiştir.
+- **Temiz & Hafif Paket:** Sadece gerekli 10 yerelleştirme dosyası (5 `de/*.locres` + 5 `2.1.0` `*.locmeta`, toplam **676 KB**). Oyunun diğer dillerine, fontlarına veya arayüz dosyalarına dokunmaz.
 - **Birebir `v2.1.0.61180` Uyumlu:** Tüm yer tutucular (`{0}`, `{ReductionPercentage}` vb.) ve zengin metin etiketleri (`<bh1>`, `</>` vb.) doğrulanmıştır.
 
 ---
@@ -80,7 +81,7 @@
 
 | Dosya | Boyut | SHA256 |
 | :--- | :---: | :--- |
-| `Tempest-Windows_P.pak` | `709.257` bayt (~693 KB) | `ED1D2EAEBA36BB372D27AC43E4C090715FD90A64A1370371D99178F3E1D3B7C2` |
+| `Tempest-Windows_P.pak` | `691.991` bayt (~676 KB) | `5399ADEC98C211D2823E04822788ADC76B4E6491A755AA9DB259725A1C1CD60B` |
 
 ---
 
