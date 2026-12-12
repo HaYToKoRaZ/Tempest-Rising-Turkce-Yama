@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Oyun%20Sürümü-v2.1.0.61180-E67E22?style=for-the-badge" alt="Oyun Sürümü" />
   <img src="https://img.shields.io/badge/Kapsam-8.701%20%2F%208.702%20(%2599.9)-2ECC71?style=for-the-badge" alt="Kapsam" />
   <img src="https://img.shields.io/badge/DLC-The%20Veti's%20Wrath%20Dahil-9B59B6?style=for-the-badge" alt="DLC" />
-  <img src="https://img.shields.io/badge/Paket%20Boyutu-676%20KB-3498DB?style=for-the-badge" alt="Boyut" />
+  <img src="https://img.shields.io/badge/Paket%20Boyutu-2.21%20MB-3498DB?style=for-the-badge" alt="Boyut" />
   <img src="https://img.shields.io/badge/%C3%87eviri-%25100%20S%C4%B1f%C4%B1rdan%20%C3%96zg%C3%BCn-1ABC9C?style=for-the-badge" alt="Sıfırdan Özgün" />
 </p>
 
@@ -72,7 +72,7 @@
 
 ### Öne Çıkanlar
 - **%100 Sıfırdan Özgün `v2.1.0.61180` Çevirisi:** Eski sürüm yamalarından hiçbir satır alınmadan tüm **8.701 satır** doğrudan orijinal `v2.1.0.61180` İngilizcesinden tek tutarlı sözlükle sıfırdan çevrilmiştir.
-- **Temiz & Hafif Paket:** Sadece gerekli 10 yerelleştirme dosyası (5 `de/*.locres` + 5 `2.1.0` `*.locmeta`, toplam **676 KB**). Oyunun diğer dillerine, fontlarına veya arayüz dosyalarına dokunmaz.
+- **Temiz & Hafif Paket:** Sadece gerekli 12 yerelleştirme dosyası (5 `Game..Game5` + `Engine` `de/*.locres` ve `*.locmeta`, toplam **2,21 MB**). Klavye/fare tuş adları (`Boşluk`, `Geri Sil`, `Sol Tık` vb.) dahil tüm Almanca kalıntıları temizlenmiştir; oyunun diğer dillerine, fontlarına veya arayüz dosyalarına dokunmaz.
 - **Birebir `v2.1.0.61180` Uyumlu:** Tüm yer tutucular (`{0}`, `{ReductionPercentage}` vb.) ve zengin metin etiketleri (`<bh1>`, `</>` vb.) doğrulanmıştır.
 
 ---
@@ -81,7 +81,7 @@
 
 | Dosya | Boyut | SHA256 |
 | :--- | :---: | :--- |
-| `Tempest-Windows_P.pak` | `691.991` bayt (~676 KB) | `5399ADEC98C211D2823E04822788ADC76B4E6491A755AA9DB259725A1C1CD60B` |
+| `Tempest-Windows_P.pak` | `2.313.165` bayt (~2,21 MB) | `F40E5C7A6574A37B8B548FA29826FFB5F981913A847653A588CEB3CD2E501551` |
 
 ---
 
